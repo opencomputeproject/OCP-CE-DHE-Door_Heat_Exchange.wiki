@@ -1,0 +1,130 @@
+<img src="https://146a55aca6f00848c565-a7635525d40ac1c70300198708936b4e.ssl.cf1.rackcdn.com/images/d1578ee1077d751224205d48614c8882121d1980.png" width="125" alt="CE - Door Heat Exchanger project logo" />
+
+==Welcome==
+
+:Welcome to the OCP '''Door Heat Exchanger''' Sub-Project.
+
+:This Project is open to the public and we welcome all those who would like to be involved.
+
+:Disclaimer: Please do not submit any confidential information to the Project Community. All presentation materials, proposals, meeting minutes and/or supporting documents are published by OCP and are open to the public in accordance to OCP's Bylaws and IP Policy. This can be found on the OCP [http://www.opencompute.org/about/ocp-policies/ OCP Policies] page.  If you have any questions please contact OCP.
+
+===Project Leadership===
+* [mailto:john.fernandes@ocproject.net John Fernandes] (Meta)
+''Rack & Power Project Incubation Committee Representative''
+* [mailto:steve.mills@ocproject.net Steve Mills] (Meta)
+''Rack & Power Project Leads''
+* [mailto:caleb.lusk@ocproject.net Caleb Lusk] (Rittal)
+* [mailto:hamid.keyhani@ocproject.net Hamid Keyhani] (Facebook) 
+
+''Door Heat Exchanger Workstream Leads''
+* [mailto:jabari.george@ocproject.net Jabari George] (Independent)
+* [mailto:ann-kathrin.dechert@ocproject.net Ann-Kathrin Dechert] (Rittal)
+
+==Documents==
+
+:- [https://docs.google.com/document/d/109Yspz3Hpukd0t_n1JyXo6Q0DFwxQMJF_RJoeQJ_0kc/edit?usp=sharing ACS Charter]
+:- [https://docs.google.com/document/d/1xpIQEa4CWb9l8ZUC8P8WGMy5B6g2a5VvKuZgEvTl9xk/edit Meeting Minutes (Working Doc)]
+:- OCP Presentation Template - please contact [mailto:michael@opencompute.org Michael Schill] for a copy
+
+ACS Door Heat Exchanger Workstream Work in Progress Documents
+:- [https://docs.google.com/presentation/d/1JYl5j8u-c5Xk0of3rkxcYBwYgU1uhzn2rg0NDB62SSg/edit#slide=id.p1 ACS  Door HEX Options Presentation]
+:- [http://files.opencompute.org/oc/public.php?service=files&t=b90d38553ae1da7c854c20a1e40f4ecb&download High-Power GPU Rack Concept presentation]
+:- [https://docs.google.com/document/d/1NW-67-tXHGit45aEbZn2ABGFXhM93IWPiGJaVsxLLxg/edit#heading=h.haapch Working OCP Specification]
+:- [http://files.opencompute.org/oc/public.php?service=files&t=e8e46af5aa3d470fc91c8618bb239dee&download ACS Door Heat Exchanger Requirements Document for Open Rack Revision .95]
+
+==Get Involved==
+
+If you would like to get more involved in the project, please sign-up on the mailing list.  This is the primary method that we use to communicate project status, meeting schedules, and agendas.
+
+:- [https://ocp-all.groups.io/g/OCP-ACS ACS Mailing List]
+:- [https://ocp-all.groups.io/g/OCP-ACS-Door-Heat-Exchanger ACS Door Heat Exchanger Mailing List]
+
+==Regular Project Calls==
+Every other Thursday from 12-1pm ET
+
+===Call link===
+:- [https://global.gotomeeting.com/join/600541373 Link to ACS Door Heat Exchanger Workstream Calls]
+You can also dial in using your phone.
+United States (Toll Free): 1 866 899 4679
+United States: +1 (669) 224-3318
+Access Code: 600-541-373 
+
+
+===Recordings from Past Calls===
+''Door Heat Exchanger''
+
+:- [https://drive.google.com/file/d/1fOC7A_ihbP8jFJk2ybwIC34KlHXQ6EGs/view?usp=drive_link June 6, 2024]
+:- [https://drive.google.com/file/d/1KxTrLb7rYdpGpUW0yZsLapL4L8q5uOpB/view?usp=drive_link May 9, 2024]
+:- [https://drive.google.com/file/d/1x6S7FWeap9GPcKoYcMM2XFmm4rs68byh/view?usp=drive_link March 28, 2024]
+:- [https://drive.google.com/file/d/11Xsmehg5rR0wbddkDTFgBvtgLmfL-F3d/view?usp=drive_link February 29, 2024]
+:- [https://drive.google.com/file/d/1TQ3xaaC4r1nmlDB6Y1BMJGOClX5o5uOq/view?usp=drive_link February 15, 2024]
+:- [https://drive.google.com/file/d/1Og-NzhfvwOZeZCc6w7_SeHWyTFbWL-Wc/view?usp=drive_link February 2, 2024]
+:- [https://drive.google.com/file/d/1KXrMtFhHZJJ2GuZmiaGpHywGn6MKsDVm/view?usp=drive_link January 18, 2024]
+:- [https://drive.google.com/file/d/1eyKPw5mj59rShb0k2WD4uYY7J680URzx/view?usp=drive_link January 4, 2024]
+:- [https://www.youtube.com/watch?v=A1USiEPehLc December 7, 2023]
+:- [https://www.youtube.com/watch?v=SNWzXcT8HVg November 9, 2023]
+:- [https://www.youtube.com/watch?v=nRiISEEnclo October 27, 2023]
+:- [https://www.youtube.com/watch?v=LbUM4Jeg1vs September 28, 2023]
+:- [https://www.youtube.com/watch?v=D4saxi-k6EE September 14, 2023]
+:- [https://www.youtube.com/watch?v=66CuiUcGZ1M August 17, 2023]
+:- [https://www.youtube.com/watch?v=G_VsDQU0Ek8 July 20, 2023]
+:- [https://www.youtube.com/watch?v=oQn9Jz2fshk July 6, 2023]
+:- [https://www.youtube.com/watch?v=xV5X6HHq8_Y June 22, 2023]
+:- [https://www.youtube.com/watch?v=p28HBTTbZO0 May 25, 2023]
+:- [https://www.youtube.com/watch?v=bH4Eu_8e0r0 May 11, 2023]
+:- [https://www.youtube.com/watch?v=NYusokwlOb0 April 27, 2023]
+:- [https://www.youtube.com/watch?v=xkV2BNUAUH0 March 30, 2023]
+:- [https://www.youtube.com/watch?v=frg0K54GiUE March 2, 2023]
+:- [https://www.youtube.com/watch?v=Mb2s712lGL8 February 2, 2023]
+:- [https://www.youtube.com/watch?v=k7yHA1Y0bro January 19, 2023]
+:- [https://transcripts.gotomeeting.com/#/s/50e36d83c13467b6c4e567ac8032abd5cd962f9d02655930c32de31441bedff5 November 10th, 2022]
+:- [https://transcripts.gotomeeting.com/#/s/dbfaa4e12adeab13e6c44aa7c0d1e792a0b3b5f24175f979d6187f89760f34a0 October 23rd, 2022]
+:- [https://www.youtube.com/watch?v=nmUYbEmmRQ8 October 16th, 2022]
+:- [https://www.youtube.com/watch?v=hLyKA1BaSOY September 22nd, 2022]
+:- [https://www.youtube.com/watch?v=e5jW3y4PnqM September 15th, 2022]
+:- [https://www.youtube.com/watch?v=tgvkx12UOBQ August 4th, 2022]
+:- [https://www.youtube.com/watch?v=diCzqJZKpjc July 7th, 2022]
+:- [https://www.youtube.com/watch?v=TzheTQtmEaQ June 9th, 2022]
+:- [https://www.youtube.com/watch?v=MVEM01rjafc May 12th, 2022]
+:- [https://www.youtube.com/watch?v=SJRpnyaBVNs April 14th, 2022]
+:- [https://www.youtube.com/watch?v=je8fsCKausM March 31st, 2022]
+:- [https://www.youtube.com/watch?v=oNrgCdRzehU March 17th, 2022]
+:- [https://www.youtube.com/watch?v=D9Z0PLhWfNc February 17th, 2022]
+:- [https://www.youtube.com/watch?v=dyrBNgjTye4 January 20th, 2022]
+:- [https://www.youtube.com/watch?v=Yz3_LIyZqf8 December 9th, 2021]
+:- [https://www.youtube.com/watch?v=O_upSrWSlsM October 28th, 2021]
+:- [https://www.youtube.com/watch?v=gVHEl6O44hw October 14th, 2021]
+:- [https://www.youtube.com/watch?v=klFdJwH2FiA September 17th, 2021]
+:- [https://www.youtube.com/watch?v=E0y0SbHJV3k July 22nd, 2021]
+:- [https://www.youtube.com/watch?v=eNGLBxuKfjw July 8th, 2021]
+:- [https://www.youtube.com/watch?v=nF1hteA-juU May 27th, 2021]
+:- [https://www.youtube.com/watch?v=2iPqCDjqbYU May 13th, 2021]
+:- [https://www.youtube.com/watch?v=ySPI9ZLFFKM April 29th, 2021]
+:- [https://www.youtube.com/watch?v=SQmLoqouPTs April 15th, 2021]
+:- [https://www.youtube.com/watch?v=tkPWEURdFcE February 18th, 2021]
+:- [https://www.youtube.com/watch?v=JbMqmUsIlUM February 4th, 2021]
+:- [https://www.youtube.com/watch?v=GarcE8iAwpo Janaury 21st, 2021]
+:- [https://www.youtube.com/watch?v=wEQD14GHHc8 December 10th, 2020]
+:- [https://www.youtube.com/watch?v=icKWazgYhMY&feature=youtu.be October 29th, 2020]
+:- [https://www.youtube.com/watch?v=G6rLNupKqMA October 15th, 2020]
+:- [https://www.youtube.com/watch?v=vbe20RimLrQ September 17th, 2020]
+:- [https://www.youtube.com/watch?v=yg0LVSYrB38 August 20th, 2020]
+:- [https://www.youtube.com/watch?v=UbfMUqeaypI&feature=youtu.be May 28th, 2020]
+:- [https://www.youtube.com/watch?v=qEzGr93qF1Y&feature=youtu.be April 2nd, 2020]
+:- [https://www.youtube.com/watch?v=6v6xKl8dcM0&feature=youtu.be March 5th, 2020]
+:- [https://www.youtube.com/watch?v=HPD95KB01Js&feature=youtu.be October 17th, 2019]
+:- [https://www.youtube.com/watch?v=cgcZQFKrgc4&feature=youtu.be August 22nd, 2019]
+:- [https://www.youtube.com/watch?v=ZvfPQKlvuQE&feature=youtu.be May 2nd, 2019]
+:- [https://www.youtube.com/watch?v=THkFfJF8ONc&feature=youtu.be March 7th, 2019]
+:- [https://www.youtube.com/watch?v=gEp61z_WAEo&feature=youtu.be February 7th, 2019]
+:- [https://www.youtube.com/watch?v=DUhbFi7lqfU&feature=youtu.be January 24th, 2019]
+:- [https://www.youtube.com/watch?v=SSdZVivfJ_g&feature=youtu.be December 13th, 2018]
+:- [https://www.youtube.com/watch?v=YE12PcWplx0&feature=youtu.be November 29th, 2018]
+:- [https://www.youtube.com/watch?v=_V8kQe_iPSE&feature=youtu.be November 1st, 2018]
+:- [https://www.youtube.com/watch?v=cmbtz5IVrZE&feature=youtu.be October 18th, 2018]
+:- [https://docs.google.com/document/d/1xpIQEa4CWb9l8ZUC8P8WGMy5B6g2a5VvKuZgEvTl9xk/edit  Notes from Oct 18 Call]
+
+''ACS Kickoff Calls''
+:- [https://www.youtube.com/watch?v=GOu2p_hxYIQ&feature=youtu.be September 19th, 2018]
+:- [https://www.youtube.com/watch?v=rBqseFpSOw4&feature=youtu.be September 5th, 2018]
+:- [https://www.youtube.com/watch?v=PGGaot_wfPA&feature=youtu.be August 15th, 2018]
